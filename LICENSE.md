@@ -1,4 +1,4 @@
-# 
+# Enhance your trading with advanced meme coin sniper bot | price-impact-analysis + back-running, the #1 meme coin sniper bot. Includes price-impact-analysis and back-running for a
 
 
 
